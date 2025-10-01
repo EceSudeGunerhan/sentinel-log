@@ -1,0 +1,73 @@
+{
+  "vpn": {
+    "total": 22,
+    "sources": {
+      "Fortinet": 5,
+      "Unknown": 8,
+      "Cisco ASA": 3,
+      "BIND DNS": 6
+    }
+  },
+  "http": {
+    "total": 5,
+    "sources": {
+      "Unknown": 2,
+      "Cisco Umbrella": 3
+    }
+  },
+  "dhcp": {
+    "total": 12,
+    "sources": {
+      "ISC DHCP": 11,
+      "Unknown": 1
+    }
+  },
+  "ids": {
+    "total": 13,
+    "sources": {
+      "Unknown": 8,
+      "Cisco Umbrella": 5
+    }
+  },
+  "dns": {
+    "total": 15,
+    "sources": {
+      "BIND DNS": 12,
+      "Unknown": 3
+    }
+  },
+  "firewall": {
+    "total": 13,
+    "sources": {
+      "Unknown": 13
+    }
+  },
+  "other": {
+    "total": 3,
+    "sources": {
+      "Unknown": 3
+    }
+  },
+  "auth": {
+    "total": 4,
+    "sources": {
+      "Unknown": 1,
+      "BIND DNS": 3
+    }
+  },
+  "mail": {
+    "total": 21,
+    "sources": {
+      "Unknown": 16,
+      "Postfix": 2,
+      "Cisco Umbrella": 2,
+      "BIND DNS": 1
+    }
+  },
+  "db": {
+    "total": 2,
+    "sources": {
+      "BIND DNS": 2
+    }
+  }
+}

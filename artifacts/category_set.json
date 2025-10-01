@@ -1,0 +1,16 @@
+[
+  "auth",
+  "network",
+  "http",
+  "dns",
+  "dhcp",
+  "firewall",
+  "ids",
+  "proxy",
+  "vpn",
+  "mail",
+  "system",
+  "app",
+  "db",
+  "other"
+]
